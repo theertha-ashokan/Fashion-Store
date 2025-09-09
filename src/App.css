@@ -1,0 +1,126 @@
+.parallax {
+  height: 100vh;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.parallax h1 {
+  color: white;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+.typewriter {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #e91e63;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #e91e63;
+  width: 0;
+  margin: auto;
+  animation: typing 3s steps(20) forwards, blink 0.6s infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+.carousel-item img {
+  height: 100vh;  /* full screen height */
+  object-fit: cover;
+}
+.carousel-item {
+  height: 100vh; /* full screen height */
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* shows full image */
+  background-color: #000; /* fills gaps with black (can use white or any color) */
+}
+.parallax {
+  height: 100vh;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: top center; /* adjust focal point */
+}
+
+
+.carousel-img {
+  height: 80vh;   /* makes all images same height */
+  object-fit: cover;  /* crop but keep ratio */
+}
+
+
+.gallery-item {
+  cursor: pointer;
+}
+
+.gallery-img {
+  transition: transform 0.4s ease, filter 0.3s ease;
+}
+
+.gallery-item:hover .gallery-img {
+  transform: scale(1.1);
+  filter: brightness(70%);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+.gallery-img {
+  height: 300px;           /* same height for all images */
+  width: 100%;             /* full width of column */
+  object-fit: contain;     /* show entire image without cropping */
+  background-color: #fffaf0; /* optional: matches gallery bg */
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover .gallery-img {
+  transform: scale(1.05);  /* optional zoom on hover */
+}
+
+.gallery-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
